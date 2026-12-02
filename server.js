@@ -1,7 +1,7 @@
 import express from "express";
 import { rateLimit } from "express-rate-limit"
 import "dotenv/config";
-import { aiChatComplete } from "./groqEndpoint.js";
+import { aiChatComplete } from "./src/groqEndpoint.js";
 
 const app = express();
 
